@@ -62,5 +62,5 @@ def test_the_submission_guide_accounts_for_all_four_expected_outputs():
 def test_the_guide_points_at_the_public_repository_for_the_runnable_model():
     """Output 2 is code, so the only way to hand it in is a route to run or read it."""
     text = GUIDE.read_text(encoding="utf-8")
-    assert "github.com/ajjandreimercado/IT113_FINALPROJECT" in text
+    assert "github.com/ajjandreimercado/IT113_FINALPROJECT-" in text
     assert "colab.research.google.com" in text, "no one-click route to run the model"

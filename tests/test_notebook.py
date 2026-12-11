@@ -71,7 +71,7 @@ def test_setup_cell_finds_the_project_by_contents_not_by_folder_name(notebook, t
     """The clone is named after the repo and the bundle after our own folder, so the
     setup cell must locate the project by looking for src/corpus.py rather than by
     expecting a name. This failed once on Colab, where the clone arrives as
-    IT113_FINALPROJECT and the bundle unpacks as IT113_FINAL_PROJECT.
+    IT113_FINALPROJECT- and the bundle unpacks as IT113_FINAL_PROJECT.
     """
     setup = "".join(code_cells(notebook)[0]["source"])
     tree = ast.parse(setup)
@@ -84,7 +84,7 @@ def test_setup_cell_finds_the_project_by_contents_not_by_folder_name(notebook, t
     exec(compile(ast.Module([definition], []), "<setup cell>", "exec"), namespace)
     find_project = namespace["find_project"]
 
-    for folder in ("IT113_FINALPROJECT", "IT113_FINAL_PROJECT", "whatever-they-renamed-it"):
+    for folder in ("IT113_FINALPROJECT-", "IT113_FINAL_PROJECT", "whatever-they-renamed-it"):
         content = tmp_path / folder / "src"
         content.mkdir(parents=True)
         (content / "corpus.py").touch()

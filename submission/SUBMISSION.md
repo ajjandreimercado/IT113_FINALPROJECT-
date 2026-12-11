@@ -32,12 +32,12 @@ so that every figure in the report can be reproduced rather than taken on trust.
 itself, and runs end to end in about a minute. Reading it there needs no account; running it
 needs a free Google sign-in, because Colab has to attach a machine to run on:
 
-https://colab.research.google.com/github/ajjandreimercado/IT113_FINALPROJECT/blob/main/notebooks/IT113_walkthrough.ipynb
+https://colab.research.google.com/github/ajjandreimercado/IT113_FINALPROJECT-/blob/main/notebooks/IT113_walkthrough.ipynb
 
 **Or read it without running it.** The notebook is stored with all of its outputs, so it can be
 read straight through:
 
-https://github.com/ajjandreimercado/IT113_FINALPROJECT/blob/main/notebooks/IT113_walkthrough.ipynb
+https://github.com/ajjandreimercado/IT113_FINALPROJECT-/blob/main/notebooks/IT113_walkthrough.ipynb
 
 **Or run it locally**, from the repository or the offline archive:
 
@@ -54,10 +54,10 @@ python -m scripts.demo          # score real held-out messages
 ```
 
 **Repository (public, no account needed):**
-https://github.com/ajjandreimercado/IT113_FINALPROJECT
+https://github.com/ajjandreimercado/IT113_FINALPROJECT-
 
 **Whole project as a ZIP:**
-https://github.com/ajjandreimercado/IT113_FINALPROJECT/archive/refs/heads/main.zip
+https://github.com/ajjandreimercado/IT113_FINALPROJECT-/archive/refs/heads/main.zip
 
 ## Headline results
 

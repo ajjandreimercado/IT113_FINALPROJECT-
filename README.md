@@ -7,7 +7,7 @@ A phishing-detection study on 2,024 real email messages: what threats the corpus
 contains, whether an interpretable model can detect them, and what an organisation should do
 about the ones it misses.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ajjandreimercado/IT113_FINALPROJECT/blob/main/notebooks/IT113_walkthrough.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ajjandreimercado/IT113_FINALPROJECT-/blob/main/notebooks/IT113_walkthrough.ipynb)
 
 Runs end to end in the browser — no account needed to read it, no install to run it.
 
@@ -54,7 +54,7 @@ The submitted PDF is [`submission/group_name_IT113_Mercado_Gonzaga.pdf`](submiss
 study interactively and is committed with its outputs, so it reads without being run. It imports
 the code in `src/` rather than containing a copy, so it cannot drift away from the report.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ajjandreimercado/IT113_FINALPROJECT/blob/main/notebooks/IT113_walkthrough.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ajjandreimercado/IT113_FINALPROJECT-/blob/main/notebooks/IT113_walkthrough.ipynb)
 
 That link opens this notebook in Google Colab, where the first cell clones the project and
 fetches the corpora by itself. Reading it needs no Google account; running it needs a free one.
